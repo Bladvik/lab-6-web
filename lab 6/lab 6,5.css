@@ -1,0 +1,51 @@
+body {
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: #1B1A17;
+}
+
+.loader {
+    position: relative;
+    width: 550px;
+    height: 550px;
+    animation: rotate 3.5s linear infinite;
+}
+
+.circle {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    border: 25px solid transparent;
+    border-top: 25px solid #02b0c7;
+    border-right: 25px solid #02b0c7;
+    border-bottom: 25px dotted #02b0c7;
+    border-left: 25px dashed #02b0c7;
+    border-radius: 50%;
+    box-sizing: border-box;
+}
+
+.arrow {
+    position: absolute;
+    top: 75%;
+
+    right: 8%;
+    transform: rotate(136deg);
+    width: 0;
+    height: 0;
+    border-top: 42px solid transparent;
+    border-bottom: 42px solid transparent;
+    border-left: 95px solid #02b0c7;
+}
+
+@keyframes rotate {
+    0% {
+        transform: rotate(0deg);
+    }
+    100% {
+        transform: rotate(360deg);
+    }
+}
